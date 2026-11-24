@@ -14,12 +14,14 @@ Collects real-time thrust data via an HX711 load cell amplifier and exports resu
 
 Output of `Plot_Thrust.py`. The script adds a 0.2545 kg (about 2.5 N) auto-calibration offset to every force sample before it finds the peak and integrates the impulse.
 
-| Metric          | Value                  |
-| --------------- | ---------------------- |
-| Peak Thrust     | 19.75 kg (193.7 N)     |
-| Time to Peak    | 2.86 sec               |
-| Recording Time  | ~11.9 sec              |
-| Total Impulse   | 28.55 kg·s (280.1 N·s) |
+| Metric          | Value                    |
+| --------------- | ------------------------ |
+| Peak Thrust     | ~190 N                   |
+| Burn Time       | 3.685 s                  |
+| Average Thrust  | 73.4 N                   |
+| Total Impulse   | 270.6 N·s                |
+
+Values are from the second static fire after calibration. The plot above is a raw sample that still includes the calibration offset (about 3.5% high).
 
 An earlier version of this table listed ~11.9 sec as the burn time. The test report gives a burn time of 3.685 sec.
 
